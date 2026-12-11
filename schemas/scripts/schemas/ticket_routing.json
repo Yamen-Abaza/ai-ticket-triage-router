@@ -1,0 +1,8 @@
+{
+  "ticket_id": "TCK-1042",
+  "category": "billing_issue",
+  "priority": "high",
+  "sentiment": "frustrated",
+  "target_queue": "escalations",
+  "summary": "Customer reported a duplicate charge on their latest order and requested urgent review."
+}
